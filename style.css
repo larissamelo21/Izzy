@@ -1,0 +1,60 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #FFEBB8; /* Define a cor de fundo para o corpo todo */
+    min-height: 100vh;   /* Garante que o fundo cubra toda a altura da tela */
+}
+#conteudo {
+        background: #FFEBB8;
+        text-align: center;
+        font-family: system-ui;
+    }
+
+    .btn {
+        background: #333;
+        color: white;
+        border: none;
+        padding: 10px;
+        width: 80px;
+        border-radius: 5px;
+    }
+
+
+
+#textos {
+            width: 95%;
+            max-width: 70ch;
+            margin: 20px auto;
+            font-size: clamp(1rem, 1.5vw, 1.2rem);
+            line-height: 1.6;
+
+            text-align: center;
+            font-family: system-ui;
+}
+#botao{
+        background: #333;
+        color: white;
+        border: none;
+        padding: 10px;
+        border-radius: 5px;
+
+}
+a {
+  color: #333;
+  text-decoration: none;
+}
+
+#foto{
+
+    width: 80vh;
+    height: auto;
+    margin: 0 auto;
+    padding: 5px;
+    background-color: white;
+    border-radius: 10px;
+
+}
